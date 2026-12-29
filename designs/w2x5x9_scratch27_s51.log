@@ -1,0 +1,20 @@
+2x5x9 points 9/8/10 (rank if complete: about 72); start deficit 18
+iter 5 deficit 17
+iter 6 deficit 16
+iter 9 deficit 15
+iter 10 deficit 14
+iter 105 deficit 13
+iter 211 deficit 12
+iter 273 deficit 11
+iter 421 deficit 10
+iter 676 deficit 9
+iter 2382 deficit 8
+iter 4951 deficit 7
+iter 5761 deficit 6
+iter 5841 deficit 5
+iter 6253 deficit 4
+iter 12991 deficit 3
+iter 14263 deficit 2
+iter 18002 deficit 1
+iter 51920 deficit 0
+*** COMPLETE DESIGN: points 27, rank 72, written to O_orly/runs/w2x5x9_scratch27_s51.txt

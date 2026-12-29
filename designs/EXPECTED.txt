@@ -1,0 +1,14 @@
+# design name | shape | rank of the exact scheme | engine
+p2x5x5_40c_s1 2x5x5 40 design2
+z2x5x5_c40_s1 2x5x5 40 design2
+z2x5x5_c40_s2 2x5x5 40 design2
+z2x5x5_c40_s3 2x5x5 40 design2
+q2x5x5_c40_s23094 2x5x5 40 design3
+v2x5x5_c40_s30844 2x5x5 40 design3
+w2x6x6_scratch20_s53 2x6x6 56 design2
+w2x6x7_scratch23_s52 2x6x7 65 design2
+s2x5x9_c71_s4738 2x5x9 71 design2
+w2x5x9_scratch27_s51 2x5x9 72 design2
+live_2x5x5_s1 2x5x5 40 design2
+live_2x5x6_s1 2x5x6 47 design2
+live_2x6x6_s1 2x6x6 56 design2

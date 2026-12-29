@@ -1,0 +1,12 @@
+2x5x5, 15 points, 6 colours (rank if complete: 40 + dP slack); start deficit 10
+iter 297 deficit 9
+iter 11627 deficit 8
+iter 15372 deficit 7
+iter 34976 deficit 6
+iter 41252 deficit 5
+iter 44236 deficit 4
+iter 90565 deficit 3
+iter 503645 deficit 2
+iter 687157 deficit 1
+iter 720321 deficit 0
+*** COMPLETE DESIGN: points 15, dP 15, rank 40, written to O_orly/runs/q2x5x5_c40_s23094.txt

@@ -1,0 +1,12 @@
+2x5x5 points 5/5/5 (rank if complete: about 40); start deficit 10
+iter 6 deficit 9
+iter 8 deficit 8
+iter 16 deficit 7
+iter 24 deficit 6
+iter 34 deficit 5
+iter 54 deficit 4
+iter 5336 deficit 3
+iter 7816 deficit 2
+iter 8893 deficit 1
+iter 10903 deficit 0
+*** COMPLETE DESIGN: points 15, rank 40, written to O_orly/runs/z2x5x5_c40_s3.txt

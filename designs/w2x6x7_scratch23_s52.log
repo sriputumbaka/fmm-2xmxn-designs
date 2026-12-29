@@ -1,0 +1,20 @@
+2x6x7 points 8/7/8 (rank if complete: about 65); start deficit 18
+iter 8 deficit 17
+iter 56 deficit 16
+iter 60 deficit 15
+iter 141 deficit 14
+iter 183 deficit 13
+iter 359 deficit 12
+iter 775 deficit 11
+iter 1331 deficit 10
+iter 1537 deficit 9
+iter 4780 deficit 8
+iter 6222 deficit 7
+iter 11459 deficit 6
+iter 12364 deficit 5
+iter 15463 deficit 4
+iter 22209 deficit 3
+iter 28252 deficit 2
+iter 46402 deficit 1
+iter 104366 deficit 0
+*** COMPLETE DESIGN: points 23, rank 65, written to O_orly/runs/w2x6x7_scratch23_s52.txt

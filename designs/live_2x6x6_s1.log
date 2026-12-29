@@ -1,0 +1,19 @@
+2x6x6 points 7/6/7 (rank if complete: about 56); start deficit 17
+iter 0 deficit 16
+iter 5 deficit 15
+iter 45 deficit 14
+iter 54 deficit 13
+iter 117 deficit 12
+iter 586 deficit 11
+iter 692 deficit 10
+iter 3575 deficit 9
+iter 6208 deficit 8
+iter 7287 deficit 7
+iter 7304 deficit 6
+iter 17122 deficit 5
+iter 18603 deficit 4
+iter 24242 deficit 3
+iter 28505 deficit 2
+iter 30817 deficit 1
+iter 46766 deficit 0
+*** COMPLETE DESIGN: points 20, rank 56, written to live_2x6x6_s1.txt

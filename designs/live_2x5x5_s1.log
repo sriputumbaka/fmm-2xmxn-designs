@@ -1,0 +1,12 @@
+2x5x5 points 5/5/5 (rank if complete: about 40); start deficit 10
+iter 5 deficit 9
+iter 89 deficit 8
+iter 110 deficit 7
+iter 586 deficit 6
+iter 2046 deficit 5
+iter 2049 deficit 4
+iter 9333 deficit 3
+iter 14275 deficit 2
+iter 18825 deficit 1
+iter 19985 deficit 0
+*** COMPLETE DESIGN: points 15, rank 40, written to live_2x5x5_s1.txt
